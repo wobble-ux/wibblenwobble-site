@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wibble N Wobble — Embrace the Sway</title>
+    <meta name="description" content="Wibble N Wobble — playful streetwear. Bucket hats, hoodies, and merch that embrace the sway.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <ul class="nav-links left">
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <a href="#" class="logo-link" aria-label="Wibble N Wobble home">
+            <img src="images/logo-hero.png" alt="Wibble N Wobble" class="logo-header">
+        </a>
+
+        <div class="header-actions">
+            <ul class="nav-links right">
+                <li><a href="#socials">Socials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="header-mascot peek" aria-hidden="true">
+                    <svg viewBox="0 0 100 100">
+                        <path d="M20,80 Q20,30 50,20 Q80,30 80,80 Q50,90 20,80 Z" fill="#4cc9f0"/>
+                        <circle cx="40" cy="45" r="5" fill="#fff"/><circle cx="40" cy="45" r="2" fill="#000"/>
+                        <circle cx="60" cy="45" r="5" fill="#fff"/><circle cx="60" cy="45" r="2" fill="#000"/>
+                        <path d="M40,65 Q50,75 60,65" stroke="#000" stroke-width="3" fill="none"/>
+                    </svg>
+                </li>
+            </ul>
+            <a href="cart.html" class="cart-link" aria-label="Basket">
+                <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zM7.16 14h9.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49a1 1 0 0 0-.87-1.48H5.21L4.27 2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42l-.26-.5z"/>
+                </svg>
+                <span class="cart-count" data-cart-count hidden>0</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="images/hero-bg.jpg" alt="" class="hero-bg-img" aria-hidden="true">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+            <div class="hero-brand">
+                <img src="images/logo-hero-banner.png" alt="Wibble N Wobble" class="hero-logo">
+            </div>
+
+            <div class="slogan-wrap">
+                <svg class="slogan-deco deco-left" viewBox="0 0 64 64" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="decoPink" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#ff007f"/>
+                            <stop offset="100%" stop-color="#d946ef"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 6 L36 24 L54 28 L36 32 L32 50 L28 32 L10 28 L28 24 Z" fill="url(#decoPink)"/>
+                    <circle cx="14" cy="14" r="4" fill="#ffd60a"/>
+                    <circle cx="50" cy="48" r="3" fill="#4cc9f0"/>
+                </svg>
+                <h1 class="slogan">Embrace the Sway, Elevate Your Day</h1>
+                <svg class="slogan-deco deco-right" viewBox="0 0 64 64" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="decoCyan" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#4cc9f0"/>
+                            <stop offset="100%" stop-color="#3a86ff"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M8 32 C20 18 44 18 56 32 C44 46 20 46 8 32 Z" fill="none" stroke="url(#decoCyan)" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="32" cy="32" r="6" fill="#ffd60a"/>
+                    <path d="M48 10 Q56 20 48 30" fill="none" stroke="#ff007f" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <a class="cta-btn" href="#shop">Shop Merchandise</a>
+        </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+        <div class="section-head">
+            <h2>Shop Merch</h2>
+            <p>Tees, tracksuits, hoodies &amp; more — embrace the sway</p>
+        </div>
+
+        <div class="grid">
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/142a95dc-7407-4685-b66f-998f7e7eb180.jfif" alt="Tee and shorts set colorways" class="product-image">
+                <h3 class="product-title">Tee &amp; Shorts Set</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/3de7b636-9746-46fc-9044-bcfc1bb36ac7.jfif" alt="Tee and shorts summer colorways" class="product-image">
+                <h3 class="product-title">Tee &amp; Shorts — Summer Colors</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/a49c3382-9547-435a-929a-94a252b3c9da.jfif" alt="Hoodie and joggers set colorways" class="product-image">
+                <h3 class="product-title">Hoodie &amp; Joggers Set</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card product-in-stock">
+                <div class="product-glow"></div>
+                <span class="stock-badge" data-stock-label>3 in stock</span>
+                <a href="tech-tee.html" class="product-image-link">
+                    <img src="images/download.jfif" alt="Wibble N Wobble Tech-Tee" class="product-image">
+                </a>
+                <h3 class="product-title">Wibble N Wobble Tech-Tee</h3>
+                <p class="product-price">£10.00</p>
+                <button type="button" class="product-buy-btn" data-add-to-cart="tech-tee">Add to basket</button>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/90e0b72e-4618-4ef9-9bf1-37eb375d58b4.jfif" alt="Core collection apparel and accessories" class="product-image">
+                <h3 class="product-title">Core Collection</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/9ba507d6-9af3-4f49-a24f-92f7e90e0e90.jfif" alt="Urban collection drop" class="product-image">
+                <h3 class="product-title">Urban Collection</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/50285dee-37bd-49e1-b21b-36904599361b.jfif" alt="New collection coming soon" class="product-image">
+                <h3 class="product-title">New Collection — Dropping Soon</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/333edbd3-3d0a-452c-9bb4-5c7cb47c2622.jfif" alt="Collection One lifestyle display" class="product-image">
+                <h3 class="product-title">Collection One</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/4ddd6a11-a954-408d-8a68-b8e8ef2022c6.jfif" alt="Collection One full range" class="product-image">
+                <h3 class="product-title">Collection One — Full Range</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/f65a9a2e-977c-40a0-b3a1-446b08846c7e.jfif" alt="Collection One est 2026" class="product-image">
+                <h3 class="product-title">Collection One — Est. 2026</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/98a608b9-72e6-44f7-850b-4b7fb4211a43.jfif" alt="Streetwear essentials" class="product-image">
+                <h3 class="product-title">Streetwear Essentials</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+
+            <article class="product-card">
+                <div class="product-glow"></div>
+                <img src="images/ad606a4d-688a-48a8-90fa-b004ae9275f9.jfif" alt="Logo collection apparel drop" class="product-image">
+                <h3 class="product-title">Logo Collection</h3>
+                <p class="product-price">Coming soon</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="info-section pattern-bg" id="about">
+        <h2>About Wibble N Wobble</h2>
+        <p>
+            Playful streetwear built around our wobbling mascots — bucket hats, hoodies, and merch
+            made to embrace the sway.
+        </p>
+    </section>
+
+    <section class="info-section alt" id="socials">
+        <h2>Socials</h2>
+        <p class="media-intro">Follow us for drops, behind the scenes &amp; more.</p>
+        <ul class="social-list">
+            <li>
+                <a class="social-link" href="https://www.instagram.com/wibble_n_wobble" target="_blank" rel="noopener noreferrer">
+                    <span class="social-icon-wrap social-icon-instagram" aria-hidden="true">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </span>
+                    <span class="social-username">wibble_n_wobble</span>
+                </a>
+            </li>
+            <li>
+                <a class="social-link" href="https://www.facebook.com/people/Wibblenwobble/61590409449993/" target="_blank" rel="noopener noreferrer">
+                    <span class="social-icon-wrap social-icon-facebook" aria-hidden="true">
+                        <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor" d="M13.5 8H16V4h-2.5C10.02 4 8 6.02 8 8.5V11H5v4h3v7h4v-7h3.4l.6-4H12V9c0-.55.45-1 1.5-1z"/>
+                        </svg>
+                    </span>
+                    <span class="social-username">Wibblenwobble</span>
+                </a>
+            </li>
+            <li>
+                <a class="social-link" href="https://www.snapchat.com/@wibblenwobble" target="_blank" rel="noopener noreferrer">
+                    <img src="images/icon-snapchat.png" alt="" class="social-icon-img social-icon-snapchat-img" width="32" height="32">
+                    <span class="social-username">wibblenwobble</span>
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section class="info-section" id="contact">
+        <h2>Contact</h2>
+        <p>Questions, collabs, or wholesale — get in touch.</p>
+        <div class="contact-box">
+            <p>Email: <a href="mailto:help@wibblenwobble.com">help@wibblenwobble.com</a></p>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p><strong>WIBBLE N WOBBLE</strong> · wibblenwobble.com</p>
+    </footer>
+
+    <script src="js/store-config.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
